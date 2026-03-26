@@ -1,0 +1,72 @@
+# macOS
+.DS_Store
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# React Native
+*.keystore
+*.p12
+*.key
+*.jks
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+android/.idea/
+android/local.properties
+*.hprof
+
+# iOS
+ios/build/
+ios/Pods/
+ios/DerivedData/
+*.xcworkspace
+!ios/*.xcworkspace/contents.xcworkspacedata
+*.xcuserstate
+*.xcuserdata
+
+# Metro bundler
+.metro-health-check*
+
+# Debug
+*.swp
+*.swo
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+!env.example
+
+# Temporary files
+tmp/
+temp/
+
+# Coverage
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Misc
+*.orig
