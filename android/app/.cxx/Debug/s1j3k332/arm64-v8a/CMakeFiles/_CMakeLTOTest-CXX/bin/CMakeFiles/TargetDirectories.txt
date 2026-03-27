@@ -1,0 +1,4 @@
+C:/reactnative/pilote/android/app/.cxx/Debug/s1j3k332/arm64-v8a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+C:/reactnative/pilote/android/app/.cxx/Debug/s1j3k332/arm64-v8a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+C:/reactnative/pilote/android/app/.cxx/Debug/s1j3k332/arm64-v8a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+C:/reactnative/pilote/android/app/.cxx/Debug/s1j3k332/arm64-v8a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir
