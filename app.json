@@ -1,7 +1,0 @@
-{
-  "name": "pilot",
-  "runtimeVersion": {
-    "policy": "sdkVersion"
-  }
-  //"displayName": "pilot"
-}
